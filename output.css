@@ -230,17 +230,11 @@
   .mx-auto {
     margin-inline: auto;
   }
-  .my-\[0px\] {
-    margin-block: 0px;
-  }
   .my-\[20px\] {
     margin-block: 20px;
   }
   .my-\[25px\] {
     margin-block: 25px;
-  }
-  .my-\[30px\] {
-    margin-block: 30px;
   }
   .my-\[60px\] {
     margin-block: 60px;
@@ -303,15 +297,6 @@
   .w-8 {
     width: calc(var(--spacing) * 8);
   }
-  .w-\[\%\] {
-    width: %;
-  }
-  .w-\[33\%\] {
-    width: 33%;
-  }
-  .w-\[34\%\] {
-    width: 34%;
-  }
   .w-\[40\%\] {
     width: 40%;
   }
@@ -329,27 +314,6 @@
   }
   .max-w-175 {
     max-width: calc(var(--spacing) * 175);
-  }
-  .max-w-\[\%\] {
-    max-width: %;
-  }
-  .max-w-\[7\%\] {
-    max-width: 7%;
-  }
-  .max-w-\[70\%\] {
-    max-width: 70%;
-  }
-  .max-w-\[75\%\] {
-    max-width: 75%;
-  }
-  .max-w-\[80\%\] {
-    max-width: 80%;
-  }
-  .max-w-\[85\%\] {
-    max-width: 85%;
-  }
-  .max-w-\[90\%\] {
-    max-width: 90%;
   }
   .max-w-\[1200px\] {
     max-width: 1200px;
@@ -425,29 +389,14 @@
   .gap-2\.5 {
     gap: calc(var(--spacing) * 2.5);
   }
-  .gap-\[3\] {
-    gap: 3;
-  }
-  .gap-\[3px\] {
-    gap: 3px;
-  }
   .gap-\[10px\] {
     gap: 10px;
-  }
-  .gap-\[20px\] {
-    gap: 20px;
-  }
-  .gap-\[40px\] {
-    gap: 40px;
   }
   .gap-\[50px\] {
     gap: 50px;
   }
   .gap-\[100px\] {
     gap: 100px;
-  }
-  .gap-\[px\] {
-    gap: px;
   }
   .rounded-\[30px\] {
     border-radius: 30px;
@@ -471,39 +420,6 @@
   }
   .bg-sky-600 {
     background-color: var(--color-sky-600);
-  }
-  .\[mask-image\:url\(\'\.\'\)\] {
-    mask-image: url('.');
-  }
-  .\[mask-image\:url\(\'\.\/\'\)\] {
-    mask-image: url('./');
-  }
-  .\[mask-image\:url\(\'\.\/assets\/img\/Umbrella\.svg\'\)\] {
-    mask-image: url('./assets/img/Umbrella.svg');
-  }
-  .\[mask-image\:url\(\'assets\/img\'\)\] {
-    mask-image: url('assets/img');
-  }
-  .\[mask-image\:url\(\'assets\/img\.\'\)\] {
-    mask-image: url('assets/img.');
-  }
-  .\[mask-image\:url\(\'assets\/img\/\'\)\] {
-    mask-image: url('assets/img/');
-  }
-  .\[mask-image\:url\(\'assets\/t\'\)\] {
-    mask-image: url('assets/t');
-  }
-  .\[mask-image\:url\(\'assets\/ton-image\.png\'\)\] {
-    mask-image: url('assets/ton-image.png');
-  }
-  .\[mask-size\:contain\] {
-    mask-size: contain;
-  }
-  .\[mask-position\:center\] {
-    mask-position: center;
-  }
-  .\[mask-repeat\:no-repeat\] {
-    mask-repeat: no-repeat;
   }
   .mask-repeat {
     mask-repeat: repeat;
@@ -529,26 +445,11 @@
   .py-12\.5 {
     padding-block: calc(var(--spacing) * 12.5);
   }
-  .py-\[0px\] {
-    padding-block: 0px;
-  }
   .py-\[10px\] {
     padding-block: 10px;
   }
-  .py-\[60px\] {
-    padding-block: 60px;
-  }
-  .py-\[90px\] {
-    padding-block: 90px;
-  }
-  .py-\[100\] {
-    padding-block: 100;
-  }
   .py-\[100px\] {
     padding-block: 100px;
-  }
-  .py-\[150px\] {
-    padding-block: 150px;
   }
   .pt-\[150px\] {
     padding-top: 150px;
@@ -556,20 +457,11 @@
   .pb-25 {
     padding-bottom: calc(var(--spacing) * 25);
   }
-  .pb-\[0px\] {
-    padding-bottom: 0px;
-  }
   .pb-\[10px\] {
     padding-bottom: 10px;
   }
   .pb-\[20px\] {
     padding-bottom: 20px;
-  }
-  .pb-\[50px\] {
-    padding-bottom: 50px;
-  }
-  .pb-\[60px\] {
-    padding-bottom: 60px;
   }
   .pb-\[70px\] {
     padding-bottom: 70px;
@@ -597,41 +489,14 @@
   .text-\[1\.3rem\] {
     font-size: 1.3rem;
   }
-  .text-\[1\.4rem\] {
-    font-size: 1.4rem;
-  }
-  .text-\[1\.5rem\] {
-    font-size: 1.5rem;
-  }
-  .text-\[1\.6rem\] {
-    font-size: 1.6rem;
-  }
-  .text-\[1\.9rem\] {
-    font-size: 1.9rem;
-  }
   .text-\[1rem\] {
     font-size: 1rem;
-  }
-  .text-\[2\.1rem\] {
-    font-size: 2.1rem;
   }
   .text-\[2\.2rem\] {
     font-size: 2.2rem;
   }
   .text-\[2\.3rem\] {
     font-size: 2.3rem;
-  }
-  .text-\[2\.5rem\] {
-    font-size: 2.5rem;
-  }
-  .text-\[2\.7rem\] {
-    font-size: 2.7rem;
-  }
-  .text-\[2rem\] {
-    font-size: 2rem;
-  }
-  .text-\[3rem\] {
-    font-size: 3rem;
   }
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
@@ -644,27 +509,6 @@
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
-  }
-  .text-\[1\.2remrem\] {
-    color: 1.2remrem;
-  }
-  .text-\[1\.\] {
-    color: 1.;
-  }
-  .text-\[1\.rem\] {
-    color: 1.rem;
-  }
-  .text-\[1\] {
-    color: 1;
-  }
-  .text-\[2\.3\] {
-    color: 2.3;
-  }
-  .text-\[2\.rem\] {
-    color: 2.rem;
-  }
-  .text-\[2\] {
-    color: 2;
   }
   .text-amber-300 {
     color: var(--color-amber-300);
@@ -830,65 +674,17 @@
   .\[\&_img\]\:block img {
     display: block;
   }
-  .\[\&_img\]\:h-3 img {
-    height: calc(var(--spacing) * 3);
-  }
   .\[\&_img\]\:h-12 img {
     height: calc(var(--spacing) * 12);
-  }
-  .\[\&_img\]\:w-3 img {
-    width: calc(var(--spacing) * 3);
   }
   .\[\&_img\]\:w-12 img {
     width: calc(var(--spacing) * 12);
   }
-  .\[\&_img\]\:text-blue-500 img {
-    color: var(--color-blue-500);
-  }
   .\[\&_li\]\:mb-\[10px\] li {
     margin-bottom: 10px;
   }
-  .\[\&_p\]\:w-\[\%\] p {
-    width: %;
-  }
-  .\[\&_p\]\:w-\[1\%\] p {
-    width: 1%;
-  }
-  .\[\&_p\]\:w-\[9\] p {
-    width: 9;
-  }
-  .\[\&_p\]\:w-\[10\%\] p {
-    width: 10%;
-  }
-  .\[\&_p\]\:w-\[11\%\] p {
-    width: 11%;
-  }
-  .\[\&_p\]\:w-\[90\%\] p {
-    width: 90%;
-  }
-  .\[\&_p\]\:w-\[110\%\] p {
-    width: 110%;
-  }
-  .\[\&_p\]\:w-\[112\%\] p {
-    width: 112%;
-  }
-  .\[\&_p\]\:w-\[113\%\] p {
-    width: 113%;
-  }
-  .\[\&_p\]\:w-\[115\%\] p {
-    width: 115%;
-  }
-  .\[\&_p\]\:w-\[120\%\] p {
-    width: 120%;
-  }
   .\[\&_p\]\:text-\[1\.2rem\] p {
     font-size: 1.2rem;
-  }
-  .\[\&_p\]\:text-\[1\.3rem\] p {
-    font-size: 1.3rem;
-  }
-  .\[\&_p\]\:text-\[1\.rem\] p {
-    color: 1.rem;
   }
   .\[\&_p\]\:text-neutral-600 p {
     color: var(--color-neutral-600);
@@ -948,17 +744,8 @@
   .\[\&\>details\:has\(\+details\[open\]\)\]\:border-transparent > details:has( + details[open]) {
     border-color: transparent;
   }
-  .\[\&\>div\]\:\[\&\>div\]\:mx-auto > div > div {
-    margin-inline: auto;
-  }
   .\[\&\>div\]\:mx-auto > div {
     margin-inline: auto;
-  }
-  .\[\&\>div\]\:h-\[200px\] > div {
-    height: 200px;
-  }
-  .\[\&\>div\]\:w-\[0\%\] > div {
-    width: 0%;
   }
   .\[\&\>div\]\:w-\[30\%\] > div {
     width: 30%;
@@ -972,26 +759,11 @@
   .\[\&\>div\]\:bg-sky-100 > div {
     background-color: var(--color-sky-100);
   }
-  .\[\&\>div\]\:bg-sky-100\/60 > div {
-    background-color: color-mix(in srgb, oklch(95.1% 0.026 236.824) 60%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      background-color: color-mix(in oklab, var(--color-sky-100) 60%, transparent);
-    }
-  }
   .\[\&\>div\]\:p-\[30px\] > div {
     padding: 30px;
   }
-  .\[\&\>div\]\:px-\[0px\] > div {
-    padding-inline: 0px;
-  }
-  .\[\&\>div\]\:px-\[40px\] > div {
-    padding-inline: 40px;
-  }
   .\[\&\>div\]\:px-\[50px\] > div {
     padding-inline: 50px;
-  }
-  .\[\&\>div\]\:px-\[60px\] > div {
-    padding-inline: 60px;
   }
   .\[\&\>div\]\:py-\[20px\] > div {
     padding-block: 20px;
